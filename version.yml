@@ -53,10 +53,11 @@ metadata:
   integration_date: "2026-10-01"
   template:
     source: "projectops"
-    version: "4.28.0"
+    version: "4.211.0"
+    full_version: "4.28.0"
     mode: "full"   # 통합 범위(full/version/workflows) — 업데이트 모드 재실행 기준
     integrated_date: "2026-10-01"
-    last_update_date: "2026-10-01"
+    last_update_date: "2026-12-26"
     options:
       intent: "library"   # 프로젝트 성격(app/library/both/none/manual) — 배포 질문 유도 기준
       deploy: "none"
