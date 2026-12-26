@@ -152,6 +152,6 @@ npm run check               # frontmatter, name, 접두사 검증
 ---
 
 <!-- AUTO-VERSION-SECTION: DO NOT EDIT MANUALLY -->
-## 최신 버전 : v0.14.1 (2026-11-12)
+## 최신 버전 : v0.14.2 (2026-12-16)
 
 [전체 버전 기록 보기](CHANGELOG.md)
